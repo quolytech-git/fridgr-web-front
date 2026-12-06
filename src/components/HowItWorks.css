@@ -1,0 +1,226 @@
+.how-section {
+  padding: 56px 0 112px;
+}
+
+.how-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 430px) 1fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.how-sticky-rail {
+  position: sticky;
+  top: 120px;
+}
+
+.how-title {
+  color: var(--color-ink);
+  margin-bottom: 20px;
+}
+
+.how-sub {
+  color: var(--color-body);
+  max-width: 360px;
+  margin-bottom: 28px;
+}
+
+.how-steps-col {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.how-step-sticky {
+  position: sticky;
+}
+
+.how-step-sticky--1 { top: 108px; }
+.how-step-sticky--2 { top: 124px; }
+.how-step-sticky--3 { top: 140px; }
+
+.how-step-card {
+  position: relative;
+  border-radius: 36px;
+  padding: 36px 36px 0;
+  min-height: 490px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 32px;
+  align-items: stretch;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(12, 30, 15, 0.08);
+}
+
+.how-step-card--sage {
+  background-color: var(--color-sage);
+  padding-bottom: 36px;
+}
+
+.how-step-card--lime {
+  background: var(--gradient-lime-butter);
+}
+
+.how-step-card--dark {
+  background-color: var(--color-dark);
+  color: #ffffff;
+}
+
+.how-step-glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 75% 40%, rgba(217, 242, 122, 0.2), rgba(12, 17, 13, 0) 65%);
+  pointer-events: none;
+}
+
+.how-step-copy {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  max-width: 320px;
+  padding-bottom: 36px;
+}
+
+.how-step-text-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.how-step-copy p {
+  color: var(--color-body);
+}
+
+.how-title-light {
+  color: #ffffff;
+}
+
+.how-desc-light {
+  color: rgba(255, 255, 255, 0.74) !important;
+}
+
+.how-step-badge {
+  width: 46px;
+  height: 46px;
+  border-radius: 23px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.how-step-badge--dark {
+  background-color: var(--color-dark);
+  color: var(--color-lime);
+}
+
+.how-step-badge--lime {
+  background-color: var(--color-lime);
+  color: var(--color-ink);
+}
+
+.how-step-media--photo {
+  position: relative;
+  width: 310px;
+  height: 418px;
+  border-radius: 28px;
+  overflow: hidden;
+  align-self: center;
+}
+
+.how-step-media--photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.how-goal-chips {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  right: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.how-goal-chip {
+  border: none;
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: #ffffff;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.how-goal-chip.is-active {
+  background-color: var(--color-lime);
+  color: var(--color-ink);
+}
+
+.how-step-media--phone {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  margin-bottom: -68px;
+  transform: scale(0.92);
+  transform-origin: bottom center;
+}
+
+@media (max-width: 1199px) {
+  .how-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .how-sticky-rail {
+    position: static;
+  }
+
+  .how-step-sticky {
+    position: static;
+  }
+}
+
+@media (max-width: 809px) {
+  .how-section {
+    padding: 36px 0 72px;
+  }
+
+  .how-step-card {
+    grid-template-columns: 1fr;
+    padding: 24px;
+    border-radius: 28px;
+    min-height: auto;
+  }
+
+  .how-step-card--lime,
+  .how-step-card--dark {
+    padding-bottom: 0;
+  }
+
+  .how-step-copy {
+    padding-bottom: 0;
+  }
+
+  .how-step-media--photo {
+    width: 100%;
+    height: 300px;
+  }
+
+  .how-step-media--phone {
+    margin-bottom: -90px;
+    transform: scale(0.84);
+  }
+}

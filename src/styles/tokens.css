@@ -1,0 +1,113 @@
+/* Font faces extracted verbatim from https://peridotapp.framer.website/ */
+@font-face {
+  font-family: "Urbanist";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/RFRIJEFDDNYP2G3SPLVDDAM6LQXTHLSW/F4KOPAGTNOYCQKYEBAKSIKS536ETV6GN/AEP5JZTJJB3JMLBFSBTZLRSVGYD73SDZ.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Urbanist";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/urbanist/v18/L0xjDF02iFML4hGCyOCpRdycFsGxSrqDFRkvEZmq.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Urbanist";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/Y3L2ZYYP26QQ73LRHQEGMGHU7HLMLCIE/5WHYQ3VUOWNEN3Y7DIOEXY5R4W6MYIPF/SS2LIWIFT3QZUKOLJ7TGBEFWHF3TFYQD.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Urbanist";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/5RE3A3EGPOMCLEAAP2ADSOXLMBA2GVVG/OKIGTRIMSUVQJWYHJN3PFRLK7FB7PF3Y/6SZQDHJFZ2YU5X7TY5T6ZXUSCQAEOIAE.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Urbanist";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/GDORYCYP3U3MKIKHZNDJGHDYDPVQPHAS/ORR4EYQENJF7RBGXI4RRRWUEDXEIEFZQ/6Y6VR6UQPVF2GIANVIG5ITQRQM2CLQ3A.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://framerusercontent.com/assets/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2") format("woff2");
+}
+
+:root {
+  /* Core Brand Tokens */
+  --color-ink: #0c110d;
+  --color-dark: #0c110d;
+  --color-body: #4b5348;
+  --color-muted: #8c9388;
+  --color-bg: #ffffff;
+  --color-sage: #f3f5ee;
+  --color-border: #e4e7dc;
+  --color-lime: #d9f27a;
+  --color-mint: #c9f0c8;
+  --color-butter: #fbea86;
+  --color-cream: #fff8d9;
+
+  /* Component Specific Colors */
+  --color-mint-ink: #1e6b3c;
+  --color-status-green: #3fae5a;
+  --color-chart-green: #b7e66a;
+  --color-chart-yellow: #f6e46e;
+  --color-chart-gold: #f3de5c;
+  --color-chart-track: #eef1e6;
+  --color-island: #050605;
+  --color-phone-btn: #9aa096;
+  --color-tab-muted: #7e877a;
+  --color-avatar-ring: #e6f38f;
+  --color-quote-muted: #999999;
+
+  /* Gradients */
+  --gradient-lime-butter: linear-gradient(127deg, #d9f27a 0%, #fbea86 100%);
+  --gradient-plus-glow: linear-gradient(90deg, #6fd07a 0%, #d9f27a 100%);
+  --gradient-footer-wordmark: linear-gradient(90deg, #c9f0c8 0%, #d9f27a 50%, #fbea86 100%);
+  --gradient-waitlist: linear-gradient(125deg, #c9f0c8 0%, #d9f27a 48%, #fff8d9 100%);
+  --gradient-sage-cream: linear-gradient(135deg, #f3f5ee 0%, #fff8d9 100%);
+
+  /* Glassmorphism & Shadows */
+  --glass-bg: rgba(255, 255, 255, 0.6);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.85);
+  --glass-shadow: 0px 14px 36px rgba(12, 30, 15, 0.08);
+  --glass-btn-bg: rgba(255, 255, 255, 0.14);
+  --glass-btn-border: 1px solid rgba(255, 255, 255, 0.3);
+  --dark-card-bg: rgba(255, 255, 255, 0.06);
+  --dark-card-border: 1px solid rgba(255, 255, 255, 0.08);
+
+  /* Typography */
+  --font-display: "Urbanist", "Inter", system-ui, -apple-system, sans-serif;
+  --font-body: "Urbanist", "Inter", system-ui, -apple-system, sans-serif;
+  --ease-peridot: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Radii & Layout */
+  --container-max: 1376px;
+  --section-pad-x: 32px;
+}
+
+@media (max-width: 1199px) {
+  :root {
+    --section-pad-x: 24px;
+  }
+}
+
+@media (max-width: 809px) {
+  :root {
+    --section-pad-x: 16px;
+  }
+}

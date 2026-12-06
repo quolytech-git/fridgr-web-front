@@ -1,0 +1,383 @@
+.bento-section {
+  padding: 72px 0 88px;
+}
+
+.bento-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 48px;
+}
+
+.bento-title-wrap {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.bento-title {
+  color: var(--color-ink);
+}
+
+.bento-count-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  height: 44px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background-color: var(--color-lime);
+  color: var(--color-ink);
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.bento-subtitle {
+  max-width: 390px;
+  color: var(--color-body);
+}
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.bento-cell--span2 {
+  grid-column: span 2;
+}
+
+.bento-card {
+  position: relative;
+  border-radius: 36px;
+  min-height: 400px;
+  height: 100%;
+  overflow: hidden;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.bento-tag {
+  display: inline-flex;
+  width: fit-content;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background-color: rgba(12, 17, 13, 0.08);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-ink);
+  margin-bottom: 12px;
+}
+
+.bento-tag--glass {
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(8px);
+  color: #ffffff;
+}
+
+.bento-desc {
+  color: var(--color-body);
+  margin-top: 10px;
+}
+
+/* Card 1: Adapts */
+.bento-card--adapts {
+  background: var(--gradient-lime-butter);
+  flex-direction: row;
+  align-items: stretch;
+  gap: 20px;
+  padding-bottom: 0;
+}
+
+.bento-adapts-copy {
+  flex: 1;
+  max-width: 290px;
+  padding-bottom: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.bento-adapts-phone {
+  position: relative;
+  align-self: flex-end;
+  margin-right: -12px;
+  margin-bottom: -175px;
+  transform: scale(0.84);
+  transform-origin: bottom right;
+}
+
+/* Cards 2 & 5: Photo Cards */
+.bento-card--photo {
+  justify-content: flex-end;
+  color: #ffffff;
+}
+
+.bento-photo-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s var(--ease-peridot);
+}
+
+.bento-card--photo:hover .bento-photo-bg {
+  transform: scale(1.04);
+}
+
+.bento-photo-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(12, 17, 13, 0.05) 35%, rgba(12, 17, 13, 0.78) 100%);
+}
+
+.bento-photo-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.bento-photo-content p {
+  color: rgba(255, 255, 255, 0.84);
+}
+
+/* Card 3: 3x Dark Radial */
+.bento-card--dark-stat {
+  background-color: var(--color-dark);
+  color: #ffffff;
+}
+
+.bento-dark-glow {
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(217, 242, 122, 0.28) 0%, rgba(12, 17, 13, 0) 72%);
+  pointer-events: none;
+}
+
+.bento-sparkle-chip {
+  position: relative;
+  z-index: 1;
+  width: 44px;
+  height: 44px;
+  border-radius: 22px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: var(--color-lime);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bento-3x-bottom {
+  position: relative;
+  z-index: 1;
+}
+
+.bento-3x-num {
+  font-size: 84px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  color: var(--color-lime);
+  margin-bottom: 10px;
+}
+
+.bento-3x-copy {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Card 4: Smart reminders */
+.bento-card--sage {
+  background-color: var(--color-sage);
+  gap: 20px;
+}
+
+.bento-rem-sub {
+  color: var(--color-body);
+  margin-top: 8px;
+}
+
+.bento-reminders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bento-reminder-row {
+  border: none;
+  background-color: #ffffff;
+  border-radius: 18px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  text-align: left;
+  transition: transform 0.2s ease;
+}
+
+.bento-reminder-row:active {
+  transform: scale(0.985);
+}
+
+.bento-rem-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-ink);
+  flex-shrink: 0;
+}
+
+.bento-rem-icon--activity { background-color: var(--color-lime); }
+.bento-rem-icon--drop { background-color: var(--color-butter); }
+.bento-rem-icon--moon { background-color: var(--color-cream); }
+
+.bento-rem-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.bento-rem-copy strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.bento-rem-copy span {
+  display: block;
+  font-size: 12px;
+  color: var(--color-muted);
+}
+
+.bento-switch {
+  width: 42px;
+  height: 24px;
+  border-radius: 999px;
+  background-color: var(--color-border);
+  padding: 3px;
+  display: inline-flex;
+  align-items: center;
+  transition: background-color 0.25s var(--ease-peridot);
+  flex-shrink: 0;
+}
+
+.bento-switch i {
+  width: 18px;
+  height: 18px;
+  border-radius: 9px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.14);
+  transition: transform 0.25s var(--ease-peridot);
+}
+
+.bento-switch.is-on {
+  background-color: var(--color-dark);
+}
+
+.bento-switch.is-on i {
+  transform: translateX(18px);
+  background-color: var(--color-lime);
+}
+
+/* Card 6: Progress you can see */
+.bento-card--progress {
+  background: var(--gradient-sage-cream);
+  justify-content: space-between;
+}
+
+.bento-progress-copy {
+  max-width: 340px;
+}
+
+.bento-progress-visuals {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+@media (max-width: 1199px) {
+  .bento-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 809px) {
+  .bento-section {
+    padding: 48px 0 64px;
+  }
+
+  .bento-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+
+  .bento-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bento-cell--span2 {
+    grid-column: span 1;
+  }
+
+  .bento-card {
+    border-radius: 28px;
+    min-height: 340px;
+    padding: 22px;
+  }
+
+  .bento-card--adapts {
+    flex-direction: column;
+    padding-bottom: 0;
+  }
+
+  .bento-adapts-copy {
+    max-width: none;
+    padding-bottom: 0;
+  }
+
+  .bento-adapts-phone {
+    align-self: center;
+    margin-right: 0;
+    margin-bottom: -220px;
+    transform: scale(0.8);
+    transform-origin: top center;
+  }
+
+  .bento-progress-visuals {
+    position: relative;
+    flex-direction: column;
+    align-items: stretch;
+    padding-top: 28px;
+  }
+
+  .bento-goal-float {
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 3;
+  }
+
+  .bento-weekly-float {
+    width: 100%;
+  }
+}

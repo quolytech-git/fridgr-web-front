@@ -1,0 +1,125 @@
+.final-cta-section {
+  padding: 40px 0 88px;
+}
+
+.final-cta-card {
+  position: relative;
+  border-radius: 40px;
+  overflow: hidden;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: left;
+  padding: 72px 64px;
+  background-color: var(--color-dark);
+}
+
+.final-cta-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.final-cta-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(12, 17, 13, 0.72) 0%,
+    rgba(12, 17, 13, 0.35) 55%,
+    rgba(12, 17, 13, 0.14) 100%
+  );
+}
+
+.final-cta-content {
+  position: relative;
+  z-index: 1;
+  max-width: 660px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.final-cta-title {
+  color: #ffffff;
+}
+
+.final-cta-sub {
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 410px;
+}
+
+.final-cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.final-cta-rating-pill {
+  position: absolute;
+  bottom: 24px;
+  right: 28px;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 15px;
+  border-radius: 999px;
+  background: rgba(12, 17, 13, 0.56);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  font-size: 13px;
+  color: #ffffff;
+}
+
+.final-cta-stars {
+  display: inline-flex;
+  gap: 2px;
+  color: var(--color-lime);
+}
+
+.final-cta-rating-pill span:last-child {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+@media (max-width: 809px) {
+  .final-cta-section {
+    padding: 24px 0 56px;
+  }
+
+  .final-cta-card {
+    border-radius: 28px;
+    min-height: 500px;
+    padding: 84px 22px 28px;
+    align-items: flex-end;
+  }
+
+  .final-cta-content {
+    width: 100%;
+  }
+
+  .final-cta-buttons {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .final-cta-buttons .peridot-pill-btn {
+    width: 100%;
+  }
+
+  .final-cta-rating-pill {
+    top: 22px;
+    left: 22px;
+    right: auto;
+    bottom: auto;
+  }
+}
